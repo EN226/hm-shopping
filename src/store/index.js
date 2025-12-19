@@ -1,5 +1,7 @@
 import Vue from 'vue'
 import Vuex from 'vuex'
+import user from './moudules/user'
+import cart from './moudules/cart'
 
 Vue.use(Vuex)
 
@@ -7,11 +9,16 @@ export default new Vuex.Store({
   state: {
   },
   getters: {
+    token (state) {
+      return state.user.userInfo.token
+    }
   },
   mutations: {
   },
   actions: {
   },
   modules: {
+    user,
+    cart
   }
 })
